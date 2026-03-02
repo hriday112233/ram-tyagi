@@ -1,0 +1,7 @@
+{
+  "name": "DentaMaster Pro Elite AI",
+  "description": "Premium AI diagnostic suite with lead generation tools for modern dental clinics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
